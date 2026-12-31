@@ -1,0 +1,41 @@
+{
+  "name": "mytst-coverage-matrix",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:embedded-snapshot": "node scripts/build-embedded-snapshot.mjs",
+    "build:single": "npm run build:embedded-snapshot && vite build --config vite.singlefile.config.ts && node scripts/postprocess-single.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "e2e:sufficiency": "node scripts/e2e-sufficiency.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "serve": "node scripts/serve.mjs",
+    "snapshot": "node scripts/build-snapshot.mjs",
+    "snapshot:blueprints": "node scripts/build-blueprint-evidence.mjs",
+    "snapshot:cells": "node scripts/build-cell-aggregate.mjs",
+    "sufficiency:report": "vite-node scripts/report-sufficiency.mjs",
+    "sufficiency:workbook": "vite-node scripts/make-workbook.mjs",
+    "test": "vitest run",
+    "n8n:fetch": "node scripts/n8n-fetch.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist-mono": "^5.3.0",
+    "@fontsource-variable/instrument-sans": "^5.3.0",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.454.0",
+    "playwright-core": "^1.48.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^2.1.4"
+  }
+}

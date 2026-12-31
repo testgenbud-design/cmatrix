@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/sufficiency.js": {
+      "maxDuration": 300,
+      "includeFiles": "scripts/**",
+      "excludeFiles": "{public,dist,dist-single,tests}/**"
+    },
+    "api/coverage.js": {
+      "maxDuration": 300
+    }
+  }
+}
