@@ -1,0 +1,16 @@
+{
+  "subject_code": "11-BIO",
+  "gap_labelled_questions": 193,
+  "approved_with": 2952,
+  "approved_without": 2759,
+  "required_with": 1938,
+  "required_without": 1878,
+  "deficit_with": 735,
+  "deficit_without": 862,
+  "deficit_reduction": 127,
+  "gap_cells_with": 158,
+  "gap_cells_without": 158,
+  "gap_cells_closed": 0,
+  "source_report": "reports/biology-upload-impact.md",
+  "note": "Counterfactual comparison with the 193 GAP-labelled rows removed; not a new upload event."
+}

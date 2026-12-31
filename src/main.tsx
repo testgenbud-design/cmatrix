@@ -1,0 +1,16 @@
+import '@fontsource-variable/instrument-sans';
+import '@fontsource-variable/geist-mono';
+// Devanagari fallback: blueprint section/unit names carry Hindi and Marathi text.
+import '@fontsource-variable/noto-sans-devanagari';
+import './styles/app.css';
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App';
+
+const el = document.getElementById('root');
+if (!el) throw new Error('#root missing');
+createRoot(el).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);

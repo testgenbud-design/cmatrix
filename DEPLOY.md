@@ -5,21 +5,14 @@ source, the captured fallback assets, the live rebuild scripts, and the Vercel A
 
 ## 1. Extract and upload to GitHub
 
-The ZIP contains the application files at its root. Extract it into a **new, empty folder** first;
-review the files, then upload the contents to the root of your existing GitHub repository.
+The ZIP contains the application files at its root. Extract it into a **new, empty folder** first
+and review the files. Do not upload the ZIP itself, `node_modules/`, `dist/`, or `dist-single/`.
+Vercel runs `npm ci` and `npm run build` from the committed source.
 
-Do not upload the ZIP itself, `node_modules/`, `dist/`, or `dist-single/`. Vercel runs `npm ci` and
-`npm run build` from the committed source.
-
-GitHub web upload:
-
-1. Open the existing repository and choose **Add file → Upload files**.
-2. Select all files from the extracted folder, including `api/`, `lib/`, `src/`, `public/`,
-   `scripts/`, `package.json`, `package-lock.json`, `vite.config.ts`, and `vercel.json`.
-3. Commit the changes. If your repository uses a subdirectory for this app, upload to that
-   subdirectory instead and set Vercel's **Root Directory** to the same subdirectory.
-
-Equivalent command-line flow (replace the repository URL):
+Use a Git clone and a recursive copy for this repository. A GitHub web file upload can easily leave
+out nested directories; the failed commit `d3fdd6d2c2f2e06ee483c654713e61c860213f17` contained
+only 14 root files and omitted 168 files, including every file under `api/`. After copying, verify
+the staged paths before committing:
 
 ```bash
 unzip mytst-coverage-vercel-package.zip -d coverage-upload
@@ -27,10 +20,19 @@ unzip mytst-coverage-vercel-package.zip -d coverage-upload
 git clone <your-existing-repository-url> coverage-repo
 cp -a coverage-upload/. coverage-repo/
 cd coverage-repo
+git status --short
 git add -A
-git commit -m "Add complete coverage matrix Vercel deployment"
+git diff --cached --stat
+git ls-files api/sufficiency.js api/coverage.js api/healthz.js src lib scripts public data
+git commit -m "Complete coverage matrix Vercel source package"
 git push
 ```
+
+The `git ls-files` command must list the API handlers and the source/data directories. If your
+repository uses an app subdirectory instead, copy into that subdirectory and set Vercel's **Root
+Directory** to the same subdirectory. Do not overwrite unrelated repository files. If you use
+GitHub's web uploader instead, inspect the committed tree afterward; root files alone are not a
+complete upload.
 
 ## 2. Vercel project settings
 
@@ -63,7 +65,8 @@ are exposed to the browser.
 ## 3. Deploy and smoke-test
 
 1. Deploy the GitHub commit in Vercel.
-2. Open `/healthz` and confirm a JSON response with `"ok": true`.
+2. Open `/api/healthz` and confirm a JSON response with `"ok": true`. The local production
+   server also provides `/healthz`; that is a separate local route.
 3. Open `/api/coverage?view=summary` and confirm a successful response. The app uses this
    same-origin proxy to avoid the webhook's browser CORS restriction.
 4. Open the app at `#/gaps-database`. The first live sufficiency build can take about a minute;
@@ -76,7 +79,7 @@ The API routes are:
 - `GET /api/coverage?...` — same-origin n8n proxy.
 - `GET /api/sufficiency` — live aggregate and blueprint evidence, cached for 15 minutes by default.
 - `GET /api/sufficiency?refresh=1` — force a fresh live build.
-- `GET /healthz` — deployment health check.
+- `GET /api/healthz` — Vercel deployment health check (`/healthz` is the local-server route).
 
 The sufficiency function returns a gzip body as a Web Stream. The local live payload was about
 13.6 MB raw and 559,424 bytes compressed. Vercel documents a 4.5 MB non-streamed response limit
@@ -93,29 +96,35 @@ The pattern "api/sufficiency.js" defined in `functions` doesn't match any
 Serverless Functions inside the `api` directory
 ```
 
-means Vercel cannot see that file in the committed repository. It is usually an upload or
-`.gitignore` problem, not a Vite compilation error.
+means the `functions` pattern did not match a function Vercel detected. It is not, by itself,
+a Vite compilation error or proof that the handler syntax is invalid.
 
-On GitHub's `main` branch, confirm these files exist at the repository root:
+For the observed failure, the build log named GitHub commit
+`d3fdd6d2c2f2e06ee483c654713e61c860213f17`. A read-only inspection of that commit found only
+14 files, versus 182 in the clean package: **168 files were missing**, including all three
+`api/*.js` handlers and the `src/`, `lib/`, `scripts/`, `public/`, and `data/` trees. Its
+`.gitignore` contained no API exclusion. The clean package was also tested directly with Vercel
+CLI 69.11.1's function detection: all three handlers were detected with no error. Removing or
+ignoring `api/sufficiency.js` in a negative control reproduced the exact error. Thus the confirmed
+cause of that deployment was an incomplete GitHub commit, not a Vite/handler defect.
 
-```text
-api/coverage.js
-api/healthz.js
-api/sufficiency.js
-lib/vercel-api.mjs
-scripts/refresh-live-sufficiency.mjs
-scripts/build-cell-aggregate.mjs
-scripts/build-blueprint-evidence.mjs
-scripts/excluded-questions.json
-vercel.json
+To check the commit Vercel is actually building, run these commands in a clone (the build log's
+commit may differ from an earlier commit you inspected):
+
+```bash
+git fetch origin main
+git ls-tree -r --name-only origin/main | grep -E '^(api|src|lib|scripts|public|data)/'
+git check-ignore -v api/sufficiency.js || true
+# Also inspect any .vercelignore or .nowignore committed at the repository root.
 ```
 
-If `api/` is missing, upload those files explicitly (GitHub **Add file → Create new file**,
-using paths such as `api/sufficiency.js`). Do not upload only the ZIP. Also check `.gitignore`
-for an `api`, `api/`, or broad JavaScript ignore rule; remove that rule or force-add the files
-with `git add -f`. Commit and push, then redeploy. The small
-`mytst-coverage-vercel-api-fix.zip` contains the required API files and configuration if you
-want to upload just this repair.
+For this incomplete commit, use the full package or the **missing-files repair archive**
+`mytst-coverage-vercel-missing-files-repair.zip`; extract it into a cloned repository, copy its
+contents recursively, run `git add -A`, and verify the paths before committing. The older
+`mytst-coverage-vercel-api-fix.zip` contains only 10 files and is **not sufficient** for this
+commit because it does not restore the other missing source directories. Do not upload only the
+ZIP or only the API handlers. After the corrected commit is pushed, redeploy and run the smoke
+tests in Section 3. No hosted deployment or real mutating upload test is claimed by this guide.
 
 ## 4. Progress and upload semantics
 
@@ -149,6 +158,12 @@ provide live before/after tracking. Use the hosted Vercel app for live updates.
 - Read-only live rebuild: **55,677 rows, 30,953 cells, 54,253 approved, 24 blueprints**.
 - Actual Vercel handler invoked locally: HTTP 200, streamed gzip, **559,424 bytes**, with the
   expected aggregate and evidence payload.
+- Vercel CLI **69.11.1** function detection passed for the clean package; a missing/ignored
+  `api/sufficiency.js` negative control reproduced the `unused_function` error.
+- Read-only GitHub inspection confirmed commit `d3fdd6d2c2f2e06ee483c654713e61c860213f17`
+  contained 14 files and omitted 168 packaged files.
+- Repair simulation: applying the missing-files archive to that commit produced exactly 182 files,
+  byte-identical to the full package; Vercel CLI 69.11.1 detection then passed.
 - Hosted browser smoke test: live build, 11-BIO deficit **735**, Combined gaps **158**, and no
   console errors.
 
@@ -157,4 +172,4 @@ unfocused test suite. A standalone `tsc --noEmit` attempt was killed by the sand
 limit; the Vite build and focused tests are the verified checks above.
 
 Vercel configuration references: [1](https://vercel.com/docs/project-configuration/vercel-json)
-and [1](https://vercel.com/docs/functions/serverless-functions/runtimes).
+and [2](https://vercel.com/docs/functions/serverless-functions/runtimes).

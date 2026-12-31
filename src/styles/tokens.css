@@ -1,0 +1,172 @@
+/* ------------------------------------------------------------------ */
+/* Design tokens                                                       */
+/*                                                                     */
+/* A warm-neutral grey family (not blue-grey), one graphite ink, one    */
+/* teal that appears only where an action or a confirmed state lives,   */
+/* and a four-step severity ramp that doubles as the only saturated     */
+/* colour in the interface. Light-first; dark is a re-tone of the same  */
+/* ramps, not an inversion.                                            */
+/* ------------------------------------------------------------------ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces: four tone steps, warm neutral */
+  --bg: #f7f6f4;
+  --surface: #ffffff;
+  --surface-2: #f2f0ed;
+  --surface-3: #e9e6e1;
+  --surface-inset: #faf9f7;
+
+  /* Ink */
+  --ink: #191817;
+  --ink-2: #48433d;
+  --ink-3: #7a736a;
+  --ink-4: #a49c92;
+
+  /* Lines */
+  --line: #e2ded8;
+  --line-strong: #cdc7bf;
+  --line-inset: #edebe7;
+
+  /* Accent (single) */
+  --accent: #0e6f63;
+  --accent-ink: #064a41;
+  --accent-tint: #e2f1ee;
+  --accent-line: #b6d9d2;
+
+  /* Semantic state */
+  --ok: #2f6f4f;
+  --ok-tint: #e5efe8;
+  --warn: #8a5a12;
+  --warn-tint: #f8efdd;
+  --bad: #9e2f22;
+  --bad-tint: #f7e4e0;
+  --info: #33557d;
+  --info-tint: #e6ecf3;
+  --neutral: #5c564e;
+  --neutral-tint: #eeebe7;
+
+  /* Severity ramp — the data colours */
+  --sev-critical: #a22b1c;
+  --sev-critical-tint: #f8e3df;
+  --sev-high: #9a5511;
+  --sev-high-tint: #faeadb;
+  --sev-medium: #8a7218;
+  --sev-medium-tint: #f7f0d7;
+  --sev-low: #55605c;
+  --sev-low-tint: #eaeceb;
+
+  /* Chart hues (categorical, checked for adjacent-hue separation) */
+  --c1: #0e6f63;
+  --c2: #9a5511;
+  --c3: #33557d;
+  --c4: #7b4a8c;
+  --c5: #8a7218;
+  --c6: #2f6f4f;
+  --c7: #a22b1c;
+  --c8: #5c564e;
+
+  /* Type */
+  --font-ui: 'Instrument Sans Variable', 'Instrument Sans', 'Noto Sans Devanagari Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-data: 'Geist Mono Variable', 'Geist Mono', 'Noto Sans Devanagari Variable', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* Scale: few sizes, far apart */
+  /* Typography scale, raised for dense-data readability. The brief's targets:
+     page headings 24–28, section headings 18–22, table headers 14–16,
+     table content 14–15, supporting metadata 13–14. */
+  --fs-3xs: 11px;
+  --fs-2xs: 13px;
+  --fs-xs: 14px;
+  --fs-sm: 15px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 20px;
+  --fs-2xl: 25px;
+  --fs-3xl: 28px;
+
+  /* Space */
+  --sp-1: 4px;
+  --sp-2: 6px;
+  --sp-3: 8px;
+  --sp-4: 12px;
+  --sp-5: 16px;
+  --sp-6: 20px;
+  --sp-7: 24px;
+  --sp-8: 32px;
+  --sp-9: 44px;
+  --sp-10: 60px;
+
+  /* Radius: small controls only */
+  --r-1: 4px;
+  --r-2: 6px;
+  --r-3: 9px;
+  --r-full: 999px;
+
+  /* Elevation: one system, shadow carries offset + soft blur */
+  --sh-1: 0 1px 2px rgba(25, 24, 23, 0.06), 0 1px 1px rgba(25, 24, 23, 0.04);
+  --sh-2: 0 6px 18px -6px rgba(25, 24, 23, 0.16), 0 2px 6px -2px rgba(25, 24, 23, 0.08);
+  --sh-3: 0 18px 44px -18px rgba(25, 24, 23, 0.28), 0 4px 12px -6px rgba(25, 24, 23, 0.12);
+
+  --nav-w: 232px;
+  --header-h: 56px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #141312;
+  --surface: #1c1b1a;
+  --surface-2: #232221;
+  --surface-3: #2c2a28;
+  --surface-inset: #201f1e;
+
+  --ink: #f3f1ee;
+  --ink-2: #c9c3bb;
+  --ink-3: #968f86;
+  --ink-4: #6f6961;
+
+  --line: #302e2c;
+  --line-strong: #43403c;
+  --line-inset: #272625;
+
+  --accent: #4bbfa9;
+  --accent-ink: #9fe3d5;
+  --accent-tint: #17322e;
+  --accent-line: #2a5b52;
+
+  --ok: #7cc79b;
+  --ok-tint: #1b2f24;
+  --warn: #e0ac5c;
+  --warn-tint: #322818;
+  --bad: #f08b78;
+  --bad-tint: #3a201c;
+  --info: #93b4dd;
+  --info-tint: #1d2833;
+  --neutral: #b6afa6;
+  --neutral-tint: #2a2826;
+
+  --sev-critical: #f08b78;
+  --sev-critical-tint: #3a201c;
+  --sev-high: #e0ac5c;
+  --sev-high-tint: #322818;
+  --sev-medium: #d9c86e;
+  --sev-medium-tint: #2f2b17;
+  --sev-low: #a8b3af;
+  --sev-low-tint: #24282a;
+
+  --c1: #4bbfa9;
+  --c2: #e0ac5c;
+  --c3: #93b4dd;
+  --c4: #c9a0d8;
+  --c5: #d9c86e;
+  --c6: #7cc79b;
+  --c7: #f08b78;
+  --c8: #b6afa6;
+
+  --sh-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --sh-2: 0 6px 18px -6px rgba(0, 0, 0, 0.6), 0 2px 6px -2px rgba(0, 0, 0, 0.4);
+  --sh-3: 0 18px 44px -18px rgba(0, 0, 0, 0.7), 0 4px 12px -6px rgba(0, 0, 0, 0.5);
+}

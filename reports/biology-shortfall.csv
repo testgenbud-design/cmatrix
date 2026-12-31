@@ -1,0 +1,228 @@
+subject_code,chapter_code,chapter,question_type,marks,difficulty,required,approved,staged,questions_still_needed,priority
+11-BIO,11-BIO-01,"The Living World",A_R,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-01,"The Living World",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-01,"The Living World",MCQ,1,hard,10,4,0,6,P2
+11-BIO,11-BIO-01,"The Living World",VSA,2,hard,5,1,0,4,P2
+11-BIO,11-BIO-01,"The Living World",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-01,"The Living World",C_S,4,easy,3,2,0,1,P4
+11-BIO,11-BIO-02,"Biological Classification",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-02,"Biological Classification",A_R,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-02,"Biological Classification",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-02,"Biological Classification",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-02,"Biological Classification",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-02,"Biological Classification",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-02,"Biological Classification",C_S,4,easy,3,2,0,1,P4
+11-BIO,11-BIO-02,"Biological Classification",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-02,"Biological Classification",SA,3,hard,4,3,0,1,P4
+11-BIO,11-BIO-03,"Plant Kingdom",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-03,"Plant Kingdom",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-03,"Plant Kingdom",A_R,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-03,"Plant Kingdom",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-03,"Plant Kingdom",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-03,"Plant Kingdom",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-03,"Plant Kingdom",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-04,"Animal Kingdom",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-04,"Animal Kingdom",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-04,"Animal Kingdom",A_R,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-04,"Animal Kingdom",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-04,"Animal Kingdom",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-04,"Animal Kingdom",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-04,"Animal Kingdom",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-04,"Animal Kingdom",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",SA,3,easy,4,1,0,3,P2
+11-BIO,11-BIO-05,"Morphology of Flowering Plants",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",MCQ,1,hard,10,0,0,10,P1
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",MCQ,1,medium,10,8,0,2,P4
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-06,"Anatomy of Flowering Plants",SA,3,hard,4,3,0,1,P4
+11-BIO,11-BIO-07,"Structural Organisation in Animals",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-07,"Structural Organisation in Animals",MCQ,1,easy,10,2,0,8,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",A_R,1,hard,10,4,0,6,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",VSA,2,easy,5,2,0,3,P2
+11-BIO,11-BIO-07,"Structural Organisation in Animals",MCQ,1,medium,10,7,0,3,P4
+11-BIO,11-BIO-07,"Structural Organisation in Animals",SA,3,easy,4,3,0,1,P4
+11-BIO,11-BIO-07,"Structural Organisation in Animals",SA,3,hard,4,3,0,1,P4
+11-BIO,11-BIO-08,"Cell: The Unit of Life",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-08,"Cell: The Unit of Life",A_R,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-08,"Cell: The Unit of Life",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-08,"Cell: The Unit of Life",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-08,"Cell: The Unit of Life",C_S,4,easy,3,1,0,2,P2
+11-BIO,11-BIO-08,"Cell: The Unit of Life",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-08,"Cell: The Unit of Life",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-08,"Cell: The Unit of Life",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-09,"Biomolecules",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-09,"Biomolecules",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-09,"Biomolecules",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-09,"Biomolecules",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-09,"Biomolecules",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-09,"Biomolecules",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-09,"Biomolecules",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-09,"Biomolecules",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-09,"Biomolecules",VSA,2,easy,5,3,0,2,P4
+11-BIO,11-BIO-09,"Biomolecules",SA,3,hard,4,3,0,1,P4
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",VSA,2,easy,5,2,0,3,P2
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-10,"Cell Cycle and Cell Division",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-11,"Photosynthesis in Higher Plants",LA,5,easy,2,1,0,1,P4
+11-BIO,11-BIO-12,"Respiration in Plants",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-12,"Respiration in Plants",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-12,"Respiration in Plants",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-12,"Respiration in Plants",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-12,"Respiration in Plants",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-12,"Respiration in Plants",VSA,2,easy,5,1,0,4,P2
+11-BIO,11-BIO-12,"Respiration in Plants",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-12,"Respiration in Plants",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-12,"Respiration in Plants",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-13,"Plant Growth and Development",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-13,"Plant Growth and Development",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-13,"Plant Growth and Development",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-13,"Plant Growth and Development",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-13,"Plant Growth and Development",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-13,"Plant Growth and Development",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-13,"Plant Growth and Development",A_R,1,easy,10,5,0,5,P4
+11-BIO,11-BIO-13,"Plant Growth and Development",SA,3,easy,4,3,0,1,P4
+11-BIO,11-BIO-13,"Plant Growth and Development",VSA,2,easy,5,4,0,1,P4
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",A_R,1,easy,10,3,0,7,P2
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-14,"Breathing and Exchange of Gases",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-15,"Body Fluids and Circulation",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-15,"Body Fluids and Circulation",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-15,"Body Fluids and Circulation",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-15,"Body Fluids and Circulation",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-15,"Body Fluids and Circulation",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-15,"Body Fluids and Circulation",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-15,"Body Fluids and Circulation",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-15,"Body Fluids and Circulation",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",C_S,4,easy,3,1,0,2,P2
+11-BIO,11-BIO-16,"Excretory Products and their Elimination",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-17,"Locomotion and Movement",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",VSA,2,hard,5,1,0,4,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",C_S,4,easy,3,1,0,2,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-17,"Locomotion and Movement",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-18,"Neural Control and Coordination",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-18,"Neural Control and Coordination",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-18,"Neural Control and Coordination",MCQ,1,hard,10,2,0,8,P2
+11-BIO,11-BIO-18,"Neural Control and Coordination",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-18,"Neural Control and Coordination",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-18,"Neural Control and Coordination",A_R,1,medium,10,4,0,6,P2
+11-BIO,11-BIO-18,"Neural Control and Coordination",SA,3,easy,4,2,0,2,P4
+11-BIO,11-BIO-18,"Neural Control and Coordination",VSA,2,easy,5,3,0,2,P4
+11-BIO,11-BIO-18,"Neural Control and Coordination",C_S,4,hard,3,2,0,1,P4
+11-BIO,11-BIO-18,"Neural Control and Coordination",LA,5,easy,2,1,0,1,P4
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",VSA,2,hard,5,0,0,5,P1
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",C_S,4,easy,3,0,0,3,P1
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",A_R,1,medium,10,3,0,7,P2
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",A_R,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",MCQ,1,hard,10,3,0,7,P2
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",A_R,1,easy,10,4,0,6,P2
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",C_S,4,hard,3,1,0,2,P2
+11-BIO,11-BIO-19,"Chemical Coordination and Integration",SA,3,easy,4,2,0,2,P4
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",A_R,1,medium,10,2,8,8,P2
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",MCQ,1,easy,10,4,6,6,P2
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",A_R,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",MCQ,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-01,"Sexual Reproduction in Flowering Plants",SA,3,easy,4,3,1,1,P3
+12-BIO,12-BIO-02,"Human Reproduction",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-02,"Human Reproduction",A_R,1,medium,10,2,8,8,P2
+12-BIO,12-BIO-02,"Human Reproduction",MCQ,1,easy,10,5,5,5,P3
+12-BIO,12-BIO-02,"Human Reproduction",A_R,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-02,"Human Reproduction",MCQ,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-02,"Human Reproduction",SA,3,easy,4,2,2,2,P3
+12-BIO,12-BIO-03,"Reproductive Health",A_R,1,easy,10,2,7,8,P2
+12-BIO,12-BIO-03,"Reproductive Health",A_R,1,medium,10,3,6,7,P2
+12-BIO,12-BIO-03,"Reproductive Health",MCQ,1,easy,10,4,5,6,P2
+12-BIO,12-BIO-03,"Reproductive Health",A_R,1,hard,10,5,3,5,P4
+12-BIO,12-BIO-03,"Reproductive Health",MCQ,1,hard,10,5,4,5,P4
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",A_R,1,easy,10,2,7,8,P2
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",A_R,1,medium,10,2,7,8,P2
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",MCQ,1,easy,10,4,5,6,P2
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",SA,3,easy,4,3,1,1,P3
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",A_R,1,hard,10,6,3,4,P4
+12-BIO,12-BIO-04,"Principles of Inheritance and Variation",MCQ,1,hard,10,6,2,4,P4
+12-BIO,12-BIO-05,"Molecular Basis of Inheritance",A_R,1,easy,10,2,7,8,P2
+12-BIO,12-BIO-05,"Molecular Basis of Inheritance",A_R,1,medium,10,2,7,8,P2
+12-BIO,12-BIO-05,"Molecular Basis of Inheritance",MCQ,1,easy,10,5,5,5,P3
+12-BIO,12-BIO-05,"Molecular Basis of Inheritance",MCQ,1,hard,10,5,4,5,P4
+12-BIO,12-BIO-05,"Molecular Basis of Inheritance",A_R,1,hard,10,6,3,4,P4
+12-BIO,12-BIO-06,"Evolution",A_R,1,easy,10,2,7,8,P2
+12-BIO,12-BIO-06,"Evolution",A_R,1,medium,10,2,7,8,P2
+12-BIO,12-BIO-06,"Evolution",MCQ,1,easy,10,4,5,6,P2
+12-BIO,12-BIO-06,"Evolution",A_R,1,hard,10,6,3,4,P4
+12-BIO,12-BIO-06,"Evolution",MCQ,1,hard,10,6,3,4,P4
+12-BIO,12-BIO-07,"Human Health and Disease",A_R,1,easy,10,2,6,8,P2
+12-BIO,12-BIO-07,"Human Health and Disease",A_R,1,medium,10,2,6,8,P2
+12-BIO,12-BIO-07,"Human Health and Disease",MCQ,1,easy,10,4,4,6,P2
+12-BIO,12-BIO-07,"Human Health and Disease",MCQ,1,hard,10,5,5,5,P3
+12-BIO,12-BIO-07,"Human Health and Disease",A_R,1,hard,10,6,3,4,P4
+12-BIO,12-BIO-08,"Microbes in Human Welfare",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-08,"Microbes in Human Welfare",A_R,1,medium,10,2,8,8,P2
+12-BIO,12-BIO-08,"Microbes in Human Welfare",MCQ,1,easy,10,4,6,6,P2
+12-BIO,12-BIO-08,"Microbes in Human Welfare",A_R,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-08,"Microbes in Human Welfare",MCQ,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-09,"Biotechnology - Principles and Processes",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-09,"Biotechnology - Principles and Processes",A_R,1,medium,10,2,8,8,P2
+12-BIO,12-BIO-09,"Biotechnology - Principles and Processes",MCQ,1,easy,10,4,6,6,P2
+12-BIO,12-BIO-09,"Biotechnology - Principles and Processes",A_R,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-09,"Biotechnology - Principles and Processes",MCQ,1,hard,10,6,4,4,P3
+12-BIO,12-BIO-10,"Biotechnology and its Applications",A_R,1,easy,10,2,7,8,P2
+12-BIO,12-BIO-10,"Biotechnology and its Applications",A_R,1,medium,10,3,6,7,P2
+12-BIO,12-BIO-10,"Biotechnology and its Applications",MCQ,1,easy,10,5,5,5,P3
+12-BIO,12-BIO-10,"Biotechnology and its Applications",MCQ,1,hard,10,7,3,3,P3
+12-BIO,12-BIO-10,"Biotechnology and its Applications",A_R,1,hard,10,5,4,5,P4
+12-BIO,12-BIO-11,"Organisms and Populations",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-11,"Organisms and Populations",A_R,1,medium,10,3,7,7,P2
+12-BIO,12-BIO-11,"Organisms and Populations",A_R,1,hard,10,5,5,5,P3
+12-BIO,12-BIO-11,"Organisms and Populations",MCQ,1,easy,10,5,5,5,P3
+12-BIO,12-BIO-11,"Organisms and Populations",MCQ,1,hard,10,7,3,3,P3
+12-BIO,12-BIO-12,"Ecosystem",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-12,"Ecosystem",A_R,1,medium,10,3,7,7,P2
+12-BIO,12-BIO-12,"Ecosystem",VSA,2,medium,5,2,3,3,P2
+12-BIO,12-BIO-12,"Ecosystem",A_R,1,hard,10,5,5,5,P3
+12-BIO,12-BIO-12,"Ecosystem",MCQ,1,hard,10,7,3,3,P3
+12-BIO,12-BIO-12,"Ecosystem",MCQ,1,easy,10,8,2,2,P3
+12-BIO,12-BIO-13,"Biodiversity and Conservation",A_R,1,easy,10,2,8,8,P2
+12-BIO,12-BIO-13,"Biodiversity and Conservation",A_R,1,medium,10,3,7,7,P2
+12-BIO,12-BIO-13,"Biodiversity and Conservation",MCQ,1,easy,10,4,6,6,P2
+12-BIO,12-BIO-13,"Biodiversity and Conservation",A_R,1,hard,10,5,5,5,P3
+12-BIO,12-BIO-13,"Biodiversity and Conservation",MCQ,1,hard,10,7,3,3,P3

@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-29T15:52:38.531Z",
+  "endpoint": "https://n8n.mytst.cloud/webhook/mytst-coverage",
+  "views": {
+    "summary": {
+      "bytes": 66708,
+      "ms": 1220,
+      "counts": {
+        "summary": 361
+      }
+    },
+    "classes": {
+      "bytes": 4967,
+      "ms": 884,
+      "counts": {
+        "classes": 24
+      }
+    },
+    "bankstats": {
+      "bytes": 7040,
+      "ms": 1170,
+      "counts": {
+        "bankstats": 21
+      }
+    },
+    "subtopics": {
+      "bytes": 11781036,
+      "ms": 7275,
+      "counts": {
+        "subtopics": 33927,
+        "subtopic_conflicts": 300
+      }
+    },
+    "slotbank": {
+      "bytes": 3867509,
+      "ms": 2337,
+      "counts": {
+        "slotbank": 9405
+      }
+    },
+    "inventory": {
+      "bytes": 2570252,
+      "ms": 7280,
+      "counts": {
+        "inventory": 8000
+      }
+    },
+    "readiness": {
+      "bytes": 13556,
+      "ms": 4853,
+      "counts": {
+        "readiness": 25
+      }
+    },
+    "capacity": {
+      "bytes": 36660,
+      "ms": 787,
+      "counts": {
+        "capacity": 147
+      }
+    },
+    "actions": {
+      "bytes": 20085,
+      "ms": 2010,
+      "counts": {
+        "actions": 50
+      }
+    },
+    "cognitive": {
+      "bytes": 6534984,
+      "ms": 3756,
+      "counts": {
+        "cognitive": 20000
+      }
+    },
+    "grid": {
+      "bytes": 4796300,
+      "ms": 2198,
+      "counts": {
+        "grid": 16170
+      }
+    },
+    "weakest": {
+      "bytes": 695601,
+      "ms": 907,
+      "counts": {
+        "weakest": 2870
+      }
+    },
+    "blueprint": {
+      "bytes": 1865355,
+      "ms": 925,
+      "counts": {
+        "blueprints": 24
+      }
+    },
+    "status_breakdown": {
+      "bytes": 68208,
+      "ms": 631,
+      "counts": {
+        "status_breakdown": 374
+      }
+    },
+    "chapters": {
+      "bytes": 46801,
+      "ms": 365,
+      "counts": {
+        "chapters": 423
+      }
+    },
+    "data_quality": {
+      "bytes": 117947,
+      "ms": 588,
+      "counts": {
+        "data_quality": 361
+      }
+    },
+    "duplicates": {
+      "bytes": 19023,
+      "ms": 2093,
+      "counts": {
+        "duplicates": 74
+      }
+    },
+    "questions": {
+      "bytes": 344924,
+      "ms": 846,
+      "counts": {
+        "questions": 200
+      }
+    }
+  }
+}
